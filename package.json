@@ -1,0 +1,35 @@
+{
+  "name": "saas-rbac-starter",
+  "version": "1.0.0",
+  "description": "Zero-dependency multi-tenant SaaS RBAC backend in strict TypeScript & Node.js v24 featuring scrypt auth, RFC 7519 HS256 JWTs, refresh token rotation with family theft revocation, scoped API keys, cross-tenant isolation, per-tenant SSE streams, and tamper-evident audit chains.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Yurii Volf <yurii.volf.dev@gmail.com>",
+  "homepage": "https://yuriivolf.dev",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "start": "node dist/src/index.js",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "saas",
+    "multi-tenant",
+    "rbac",
+    "jwt",
+    "oauth2",
+    "security",
+    "sse",
+    "typescript",
+    "nodejs"
+  ],
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.3"
+  }
+}

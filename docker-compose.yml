@@ -1,0 +1,25 @@
+services:
+  saas-rbac:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "127.0.0.1:3337:3337"
+    environment:
+      HOST: 0.0.0.0
+      PORT: "3337"
+      JWT_SECRET: demo-jwt-secret-change-me
+      JWT_ISSUER: saas-rbac-starter
+      ACCESS_TOKEN_TTL_SEC: "900"
+      REFRESH_TOKEN_TTL_SEC: "604800"
+      RATE_LIMIT_MAX: "120"
+      RATE_LIMIT_WINDOW_MS: "60000"
+      SEED_DEMO_TENANTS: "true"
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=16m
+    restart: unless-stopped
