@@ -1,6 +1,6 @@
 # Multi-Tenant SaaS RBAC & Auth Starter
 
-[![CI](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)](.github/workflows/ci.yml)
+[![CI](https://github.com/yurii-volf-dev/saas-rbac-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/yurii-volf-dev/saas-rbac-starter/actions/workflows/ci.yml)
 [![Node.js](https://img.shields.io/badge/Node.js-24%20ESM-339933?logo=nodedotjs&logoColor=white)](package.json)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8%20Strict-3178C6?logo=typescript&logoColor=white)](tsconfig.json)
 [![Runtime Deps](https://img.shields.io/badge/Runtime%20Dependencies-0-0F766E)](package.json)
